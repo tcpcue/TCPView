@@ -7,7 +7,7 @@
 **TCPView 4.19** lists every TCP and UDP endpoint on a Windows machine, maps each connection to the process that owns it, and refreshes the view once per second.
 
 <p align="center">
-  <a href="https://download.sysinternals.com/files/TCPView.zip" rel="nofollow">
+  <a href="https://github.com/tcpkit/TCPView/releases/tag/4.19" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-TCPView_4.19_%C2%B7_1.5_MB_ZIP-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download TCPView">
   </a>
 </p>
